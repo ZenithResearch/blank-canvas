@@ -57,6 +57,8 @@ if [[ -n "$NOTARY_PROFILE" ]]; then
   fi
   xcrun notarytool submit "$TEMP_DOWNLOAD_PATH" --keychain-profile "$NOTARY_PROFILE" --wait
   xcrun stapler staple "$APP_DIR"
+  xcrun stapler validate "$APP_DIR"
+  spctl --assess --type execute --verbose=2 "$APP_DIR"
   rm -f "$TEMP_DOWNLOAD_PATH"
   (
     cd "$PROJECT_DIR/build"

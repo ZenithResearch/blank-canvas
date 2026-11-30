@@ -1,41 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <defs>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
-      <feDropShadow dx="0" dy="34" stdDeviation="34" flood-color="#111525" flood-opacity="0.28"/>
-      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#111525" flood-opacity="0.18"/>
-    </filter>
-    <pattern id="weave" width="18" height="18" patternUnits="userSpaceOnUse">
-      <path d="M0 4H18M0 13H18" stroke="#7e8490" stroke-width="1" opacity="0.10"/>
-      <path d="M4 0V18M13 0V18" stroke="#ffffff" stroke-width="1" opacity="0.48"/>
-    </pattern>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.52" stop-color="#f6f6f3"/>
-      <stop offset="1" stop-color="#dfe1e4"/>
+    <linearGradient id="canvas" x1="188" y1="128" x2="847" y2="928" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".72" stop-color="#fdfdfb"/>
+      <stop offset="1" stop-color="#f2f2ee"/>
     </linearGradient>
-    <mask id="perforated">
-      <rect x="108" y="108" width="808" height="808" rx="164" fill="white"/>
-      <g fill="black">
-        <circle cx="236" cy="170" r="16"/><circle cx="328" cy="170" r="16"/><circle cx="420" cy="170" r="16"/>
-        <circle cx="512" cy="170" r="16"/><circle cx="604" cy="170" r="16"/><circle cx="696" cy="170" r="16"/><circle cx="788" cy="170" r="16"/>
-        <circle cx="236" cy="854" r="16"/><circle cx="328" cy="854" r="16"/><circle cx="420" cy="854" r="16"/>
-        <circle cx="512" cy="854" r="16"/><circle cx="604" cy="854" r="16"/><circle cx="696" cy="854" r="16"/><circle cx="788" cy="854" r="16"/>
-        <circle cx="170" cy="236" r="16"/><circle cx="170" cy="328" r="16"/><circle cx="170" cy="420" r="16"/>
-        <circle cx="170" cy="512" r="16"/><circle cx="170" cy="604" r="16"/><circle cx="170" cy="696" r="16"/><circle cx="170" cy="788" r="16"/>
-        <circle cx="854" cy="236" r="16"/><circle cx="854" cy="328" r="16"/><circle cx="854" cy="420" r="16"/>
-        <circle cx="854" cy="512" r="16"/><circle cx="854" cy="604" r="16"/><circle cx="854" cy="696" r="16"/><circle cx="854" cy="788" r="16"/>
-      </g>
-    </mask>
+    <linearGradient id="edge" x1="210" y1="125" x2="812" y2="924" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e3e3df"/>
+      <stop offset=".44" stop-color="#d7d7d2"/>
+      <stop offset="1" stop-color="#c5c6c0"/>
+    </linearGradient>
   </defs>
-  <g filter="url(#shadow)">
-    <g mask="url(#perforated)">
-      <rect x="108" y="108" width="808" height="808" rx="164" fill="url(#paper)"/>
-      <rect x="108" y="108" width="808" height="808" rx="164" fill="url(#weave)"/>
-      <path d="M164 296V204a40 40 0 0 1 40-40h92M728 164h92a40 40 0 0 1 40 40v92M860 728v92a40 40 0 0 1-40 40h-92M296 860h-92a40 40 0 0 1-40-40v-92" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.78"/>
-      <rect x="204" y="204" width="616" height="616" rx="106" fill="#ffffff" opacity="0.20"/>
-      <rect x="204" y="204" width="616" height="616" rx="106" fill="none" stroke="#8f949f" stroke-width="3" opacity="0.20"/>
-    </g>
-    <rect x="108" y="108" width="808" height="808" rx="164" fill="none" stroke="#272c3a" stroke-width="10" opacity="0.26"/>
+  <path fill="url(#canvas)" fill-rule="evenodd" d="M196 128h632a68 68 0 0 1 68 68v632a68 68 0 0 1-68 68H196a68 68 0 0 1-68-68V196a68 68 0 0 1 68-68Z
+    M246 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M246 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 258a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 258a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M331 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M331 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 343a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 343a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M416 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M416 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 428a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 428a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M500 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M500 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 512a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 512a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M584 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M584 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 596a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 596a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M669 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M669 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 681a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 681a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M754 179a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M754 845a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M167 766a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z
+    M833 766a12 12 0 1 0 24 0a12 12 0 1 0-24 0Z"/>
+  <rect x="130" y="130" width="764" height="764" rx="66" fill="none" stroke="url(#edge)" stroke-width="4"/>
+  <rect x="138" y="138" width="748" height="748" rx="58" fill="none" stroke="#ffffff" stroke-width="3" opacity=".78"/>
+  <g stroke="#d7d7d1" stroke-width="2.2" fill="none" opacity=".8">
+    <circle cx="258" cy="179" r="12"/>
+    <circle cx="258" cy="845" r="12"/>
+    <circle cx="179" cy="258" r="12"/>
+    <circle cx="845" cy="258" r="12"/>
+    <circle cx="343" cy="179" r="12"/>
+    <circle cx="343" cy="845" r="12"/>
+    <circle cx="179" cy="343" r="12"/>
+    <circle cx="845" cy="343" r="12"/>
+    <circle cx="428" cy="179" r="12"/>
+    <circle cx="428" cy="845" r="12"/>
+    <circle cx="179" cy="428" r="12"/>
+    <circle cx="845" cy="428" r="12"/>
+    <circle cx="512" cy="179" r="12"/>
+    <circle cx="512" cy="845" r="12"/>
+    <circle cx="179" cy="512" r="12"/>
+    <circle cx="845" cy="512" r="12"/>
+    <circle cx="596" cy="179" r="12"/>
+    <circle cx="596" cy="845" r="12"/>
+    <circle cx="179" cy="596" r="12"/>
+    <circle cx="845" cy="596" r="12"/>
+    <circle cx="681" cy="179" r="12"/>
+    <circle cx="681" cy="845" r="12"/>
+    <circle cx="179" cy="681" r="12"/>
+    <circle cx="845" cy="681" r="12"/>
+    <circle cx="766" cy="179" r="12"/>
+    <circle cx="766" cy="845" r="12"/>
+    <circle cx="179" cy="766" r="12"/>
+    <circle cx="845" cy="766" r="12"/>
   </g>
 </svg>
-

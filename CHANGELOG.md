@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this project are documented here.
+Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
+
+## [Unreleased]
+
+### Changed
+
+- Replaced the app icon with a subtle white perforated canvas — the Dock icon and public mark now use the same artwork.
+- Validate the notarization ticket and Gatekeeper assessment before packaging — a Developer ID download can advertise notarization after the checks pass.
+
+### Fixed
+
+- Report missing hosted signing configuration explicitly — an empty certificate or notarization setting fails before import.
