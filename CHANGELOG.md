@@ -7,6 +7,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ### Changed
 
+- Show a photographed portrait canvas in the app icon so the woven fabric and stretcher depth read at a glance.
 - Replaced the app icon with a subtle white perforated canvas — the Dock icon and public mark now use the same artwork.
 - Validate the notarization ticket and Gatekeeper assessment before packaging — a Developer ID download can advertise notarization after the checks pass.
 

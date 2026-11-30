@@ -4,7 +4,7 @@ A native macOS wallpaper runtime with no bundled wallpapers. It discovers signed
 
 Wallpaper developers integrate through the additive [`zenithWallpaper` host event API](docs/WALLPAPER-HOST-API.md). It standardizes app actions, preferences, and lifecycle readiness while preserving the original `window.wallpaperHost` fallback. Installed packs may also declare a signed, read-only Zenith update endpoint. Pulling those updates is off by default and never requests macOS notification permission.
 
-The application icon is generated reproducibly from `Resources/BlankCanvasIcon.svg`:
+The application icon is generated reproducibly from `Resources/BlankCanvasIcon.png`:
 
 ```sh
 zsh scripts/build-icon.sh
