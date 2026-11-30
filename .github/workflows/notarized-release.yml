@@ -28,6 +28,9 @@ jobs:
           CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
           KEYCHAIN_PASSWORD: ${{ secrets.MACOS_KEYCHAIN_PASSWORD }}
         run: |
+          : "${CERTIFICATE_P12:?Configure MACOS_CERTIFICATE_P12_BASE64}"
+          : "${CERTIFICATE_PASSWORD:?Configure MACOS_CERTIFICATE_PASSWORD}"
+          : "${KEYCHAIN_PASSWORD:?Configure MACOS_KEYCHAIN_PASSWORD}"
           certificate_path="$RUNNER_TEMP/blank-canvas.p12"
           keychain_path="$RUNNER_TEMP/blank-canvas-signing.keychain-db"
           printf '%s' "$CERTIFICATE_P12" | /usr/bin/base64 -D > "$certificate_path"
@@ -45,6 +48,9 @@ jobs:
           APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
+          : "${APPLE_ID:?Configure APPLE_ID}"
+          : "${APPLE_APP_SPECIFIC_PASSWORD:?Configure APPLE_APP_SPECIFIC_PASSWORD}"
+          : "${APPLE_TEAM_ID:?Configure APPLE_TEAM_ID}"
           xcrun notarytool store-credentials blank-canvas-notary \
             --apple-id "$APPLE_ID" \
             --password "$APPLE_APP_SPECIFIC_PASSWORD" \

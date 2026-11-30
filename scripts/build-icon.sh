@@ -9,8 +9,7 @@ MASTER="$WORK_DIR/BlankCanvasIcon-1024.png"
 OUTPUT="$PROJECT_DIR/Resources/BlankCanvasIcon.icns"
 
 mkdir -p "$WORK_DIR" "$ICONSET"
-qlmanage -t -s 1024 -o "$WORK_DIR" "$SOURCE" >/dev/null
-mv "$WORK_DIR/BlankCanvasIcon.svg.png" "$MASTER"
+sips -s format png "$SOURCE" --out "$MASTER" >/dev/null
 
 for size in 16 32 128 256 512; do
   sips -z "$size" "$size" "$MASTER" --out "$ICONSET/icon_${size}x${size}.png" >/dev/null
