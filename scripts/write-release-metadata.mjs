@@ -46,7 +46,7 @@ for (const release of releases) {
       commit,
     },
     requirements: { architecture: "arm64", minimumMacOS: "13.0" },
-    notice: "ADHOC_RELEASE_NOTICE.md",
+    ...(mode === "adhoc" ? { notice: "ADHOC_RELEASE_NOTICE.md" } : {}),
   };
   writeFileSync(metadataPath, `${JSON.stringify(metadata, null, 2)}\n`);
   checksumLines.push(`${metadata.artifact.sha256}  ${release.artifact}`);
