@@ -13,4 +13,5 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ### Fixed
 
+- Strip local build paths from packaged executables and include the ad-hoc installation notice only in ad-hoc release metadata.
 - Report missing hosted signing configuration explicitly — an empty certificate or notarization setting fails before import.

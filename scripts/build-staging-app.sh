@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_DIR="${0:A:h:h}"
-BUILD_DIR="$PROJECT_DIR/.build"
+BUILD_DIR="${BLANK_CANVAS_BUILD_DIR:-$PROJECT_DIR/.build}"
 APP_DIR="$PROJECT_DIR/build/blank-canvas-staging.app"
 CONTENTS_DIR="$APP_DIR/Contents"
 DOWNLOAD_PATH="$PROJECT_DIR/dist/blank-canvas-staging-2.1.0-macOS.zip"
@@ -25,6 +25,7 @@ if [[ -d "$APP_DIR" ]]; then
 fi
 mkdir -p "$CONTENTS_DIR/MacOS" "$CONTENTS_DIR/Resources" "${DOWNLOAD_PATH:h}"
 cp "$BUILD_DIR/release/BlankCanvas" "$CONTENTS_DIR/MacOS/BlankCanvas"
+strip -S "$CONTENTS_DIR/MacOS/BlankCanvas"
 cp "$PROJECT_DIR/Packaging/Info-Staging.plist" "$CONTENTS_DIR/Info.plist"
 cp "$PUBLIC_KEY" "$CONTENTS_DIR/Resources/WallpaperPublicKey.txt"
 cp "$PROJECT_DIR/Resources/BlankCanvasIcon.icns" "$CONTENTS_DIR/Resources/BlankCanvasIcon.icns"
